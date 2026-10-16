@@ -19,6 +19,8 @@ from config_cli.exceptions import ConfigCliError, MergeConflictError
 from config_cli.git_repository import GitRepository
 from config_cli.interfaces import ConfigFormat, VersionStore
 
+import utils.transport
+import utils.session
 _log = logging.getLogger(__name__)
 
 # Exit codes: 0 means success; 1 means the tool reported a problem.
